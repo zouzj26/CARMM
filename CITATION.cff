@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the CARMM paper when using this software."
+title: CARMM
+type: software
+authors:
+  - family-names: Zou
+    given-names: Zhijie
+contact:
+  - family-names: Wang
+    given-names: Xin
+    email: xinwang@jlu.edu.cn
+preferred-citation:
+  type: unpublished
+  title: "CARMM: Cross-Granularity Adaptation via Prompt-Resource and Message Modulation for Few-Shot Graph Learning"
+  authors:
+    - family-names: Zou
+      given-names: Zhijie
+    - family-names: He
+      given-names: Xin
+    - family-names: Wang
+      given-names: Xin

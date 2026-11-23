@@ -1,0 +1,244 @@
+{
+  "CiteSeer": {
+    "task": "node",
+    "processed": "data/Planetoid/CiteSeer/processed/data.pt",
+    "input_sha256": "6fa08e742d29f4c321236807dc6c0d6b573bf3064a1e9c51faa99e28da5b02d7",
+    "splits": {
+      "seed0/1.json": "1d20393f5a7e4b5eed1d0978bb0d19ce360a783c4d431b87c705023f1899e8b4",
+      "seed0/5.json": "c400bc243d773e50e3f13581c6ca4e0d7d54bec18cd642c961f77cbbc10667dc",
+      "seed0/10.json": "997acebed585b04bda76d096b9c61994de1ec68933346a8151dc25417c5cb7f1",
+      "seed0/20.json": "75862f915e743341829ea6058a643c6b42915834e43a8ab728ef4b65b70bd9e6",
+      "seed1/1.json": "76173871e1f9674f688f89e88ceddb16737779016ad55178758021888e562b28",
+      "seed1/5.json": "0d2821511ada8048933c1e881232a19e90ddf91538142da0c1ee098513b1872e",
+      "seed1/10.json": "241506b562750decec109ebca1a7ee8d9072157e4caa5787f7d617b90329f2f9",
+      "seed1/20.json": "ef7c92f26bd02886dc56750a879f7aa232e5f75077077f749c4a20f30a7bbaf0",
+      "seed2/1.json": "88393d1734733afd7d177764329bcfca68d20c054c0e4c5db20768f8d27c4959",
+      "seed2/5.json": "dc8e661d511b93082e7ad3c787823953d20deb875e6fb91aa65d63d64b3de043",
+      "seed2/10.json": "91323b90cee32a51d1f9742ae6ae7ddc0531fcfd89f933f98860c11003722f9e",
+      "seed2/20.json": "c09669cbbe6f61c115d61cf885a81fc13d83d95446e945360607ec35eec07d43",
+      "seed3/1.json": "6ae51f887373cfea433821a7f440aecdc287ed21f94a4cc2045ce580db55aba5",
+      "seed3/5.json": "d22922c514c1c3170af8950ce5cec3b18c4f9912819c3baaf7f588071ca8dd2c",
+      "seed3/10.json": "3cb5fc25638da71736bc464d44188e538adb57e7105ad3e2c404e554c19703e9",
+      "seed3/20.json": "fb73b24b807d8d1e7e72c0c5246d10a34824591b01d2a0201c7d299a54035ac8",
+      "seed4/1.json": "139729da89cd295fb56a763145d1610923e7f254286fa45a1fca7a155f08c595",
+      "seed4/5.json": "23fdd509eadabd132931d9565d91778a2c92e7e9c806846e35aa9a1ddfa56ce0",
+      "seed4/10.json": "b4813fa06f33b53f4c8ce6ab4c71d85a54b474d1757d16e04afb5937c6b73450",
+      "seed4/20.json": "e3da0d778d769d9be01a4b4437184fa1c2f5da7b71885b13ccaacca8e917ef48"
+    },
+    "raw_sha256": {
+      "ind.citeseer.allx": "2ac30345d95c9ec933a817ee0bdd6a5f077f8c184a20e696910192d534414668",
+      "ind.citeseer.ally": "f704b2d986dde6c2669934de1f3ae5696a6cf9455c0f6b2646a2d135ea0a1c95",
+      "ind.citeseer.graph": "d79a4ef9d3e7169aee8946145f6b7306e35bc79bffad26346cfb94e10e9912a7",
+      "ind.citeseer.test.index": "2af990671580b6b2df5d158d1038f8292e30c9cd821b5453f399659b25b723d4",
+      "ind.citeseer.tx": "539a8906a2da97628d212f2fdd668c109a8b3f0d36574b59e5d3fd5b5303da21",
+      "ind.citeseer.ty": "55e5bd1ba1e733a04598753ad1a8d57957f4b8f89e74519f41f4f4938767e4ce",
+      "ind.citeseer.x": "d20de19150741e555de0ed037195630fc194114ebc7fd72ced62810148aa22f6",
+      "ind.citeseer.y": "8ba87e515d8e3ee3cf52f6d2c5b86aa73f11ecad825a808455209ec26cd54924"
+    }
+  },
+  "Cora": {
+    "task": "node",
+    "processed": "data/Planetoid/Cora/processed/data.pt",
+    "input_sha256": "1731588175db03a8c9a92be48d3d973c30f8fdc4f385e8b090737533ea09703a",
+    "splits": {
+      "seed0/1.json": "c87bd91ce98c13fdbadc2b1926dc571193b5aea88ad0b8bcf75f50222594b9f9",
+      "seed0/5.json": "7caa77cd341733605be4ab40b97cf341f43e8b7d4e2b05361f6e8f4b43fd517d",
+      "seed0/10.json": "6434862ad36a25bf466a3cc6606a19e4d2101df0e43f8ea6a452abc63c0f08f5",
+      "seed0/20.json": "4d8bebead159721a443b111a8fe36326cd91531f4acdff74d04007256e823611",
+      "seed1/1.json": "70b2b258d358544c068e46e127ac6137217139d1c2c414dfe758cc45e0f36d21",
+      "seed1/5.json": "e759233780322a232144dbb48488e726fafc291b934983de6ed6ea26ac4a2e22",
+      "seed1/10.json": "c1001dad1846c8eef0767754ae07762f348296f4e12afc31cf1b9f6e01d7a1bd",
+      "seed1/20.json": "7fd5f812879df4d1e51d982743db87444551fcf496e70722dafeeb55d6ebabed",
+      "seed2/1.json": "4b322a0b6002130c55a09bc9ef05e0550405cd3cd5934fa5911e77d6e4bc0c47",
+      "seed2/5.json": "6525b62e18f50cf841d7d459a0288a8fd6cc7d9d4933ca26bd278f33bfb78c24",
+      "seed2/10.json": "d3e0a7f65942958c892206d914c68eff31bffedb9378a572f717b720b82864ad",
+      "seed2/20.json": "8b4cc59a5ea3df660ba8c26149f7ea610ec7bc53e0731511c6171da32b7419eb",
+      "seed3/1.json": "20a8da7e0d0b40cfa2f1ffeb7f1ae58eb8cbbfcdedc74ea4d5893b2f93074b4f",
+      "seed3/5.json": "5ae08ec7a5a16dfd4c0dd70819af8e320ee123d2aa80d3fe6376447e8ce20f62",
+      "seed3/10.json": "f4928fce997ec99c848ab4821fab6d097760c09ddca1d7d98ff20ef3b6a0f00d",
+      "seed3/20.json": "f46cd907624ecec49cb79da2b6ab963a6df05f44348c9468367b214fa7652aaf",
+      "seed4/1.json": "de9f4874c8c44d5243b52ed4526bf8217d2aed38b03a279ab7b523c3d9406649",
+      "seed4/5.json": "a711b905aa0c2793041c09356d8245c8bb848b14f8b42118503f7e9ef536582b",
+      "seed4/10.json": "2a6610103dba1045294d79cbcc4d9de14770511cb3f3d2747b118ae3aff78370",
+      "seed4/20.json": "b58de1b38badae751f9ca1fce76b40fed9f8992d154806fa9a27e29379b04e55"
+    },
+    "raw_sha256": {
+      "ind.cora.allx": "9419ba2f26f5c35243db64aba110e0f35a04851609e0dc5433450676ca6b8543",
+      "ind.cora.ally": "2b998f5cc7fedc86e7f97ca2498f47a1ffc1462c29e2d578b23bf3f62b6e7d71",
+      "ind.cora.graph": "58f13302f39dde8852dad6fe6d15b89b077b6d7f837626bce671ef80344b383d",
+      "ind.cora.test.index": "297ce89af2b51a6a194181c7dbe1796c6a1cf9cd9349a88383b1b1e227867875",
+      "ind.cora.tx": "b9afbaa4a400df991f6f02ef677e1e44da55ffc04801fd02f9e673987829226a",
+      "ind.cora.ty": "41f5ac76596a1699cc33f53084a2419e92961c42bb75f36fc38e616d348532ad",
+      "ind.cora.x": "23cfa55d91c6f624233f5eb7b6e3f141f1bd2b2ae39608a63cf5d084bb27baab",
+      "ind.cora.y": "94465c14eb53e04ca262198dcbb2521ee8af60fb3f3d546cd6ca24a511b0e7d1"
+    }
+  },
+  "DD": {
+    "task": "graph",
+    "processed": "data/TUDataset/DD/processed/data.pt",
+    "input_sha256": "65596205c55b2d5cde0784dd05458c4b68f98e8c89a2b7d763c8b2e68382c61a",
+    "splits": {
+      "seed0/5.json": "e665faacb596460a67729b4e44e5d8ee7d34289d654a00df685b68ad2e0062b4",
+      "seed0/10.json": "7d2d11c63262796b5c6ab078a3fcfbf14a4da273f3c8191394832fa0858cf4a4",
+      "seed0/20.json": "4697151b67b9e30aa385d24aae7a402ec0d7b7831c4bbe604a34e3c75feb5037",
+      "seed0/50.json": "ad06a44a3e6690a5146b6f6d37e7fe3063b2b885a13bd63f5ec3ed87ca4aaff9",
+      "seed1/5.json": "d089eac80688f8561e054939e7f8f7e66be58ee4e49bb2fde380d2db819f8359",
+      "seed1/10.json": "cb74de919462a0f851825cf099c7762b03c7e34b222d09e70231c48f8d16b58c",
+      "seed1/20.json": "ea17f215342055b25fd0ce876687792585b170431dc7b4f2e6af15d4a8123324",
+      "seed1/50.json": "504ae9b622a12612db2e13b4bf98ce7a5f57aca6addcd0ab84fde49333534348",
+      "seed2/5.json": "aef5f4ca84dcb04d10877bf8a6c2f8e2c52965bbf0b978a0bf3e6e88bdc799f7",
+      "seed2/10.json": "9ddc3b4449627ee77c66a8db7f462facc09b32751a4fb61aaa904daf5786766d",
+      "seed2/20.json": "fa229b7fc50bd5efae635070154e669a823a814b66c5c783c9aeca94c5fd3585",
+      "seed2/50.json": "33e2b7b7049ed96b0e8292e5dca8273251aa7f9d2bec94a4aaf1834ad54cf715",
+      "seed3/5.json": "7483a2e324c14695783aa8fe8c0839217dd61fa86c50febd17863a58bf18c134",
+      "seed3/10.json": "a5bd5f17dd00bdd7edaa3aa58d552094e31840c470004c3eceb27ec613177750",
+      "seed3/20.json": "285b0bc8cb15b4b33adf662d1244b58bda54a21ae54fea7b945b239e63acafc0",
+      "seed3/50.json": "950262864742182c22f44f57576e4c3fa07805c62109e6f2948f38825eff0f8f",
+      "seed4/5.json": "ad488ae61943c13dbd62d30656ec99090571a5f53575994a0efafbb8101331c4",
+      "seed4/10.json": "99eb801914bd4069c679744c5932b1782746cdad54d7e5cfb32e5b7e4c7f9a2f",
+      "seed4/20.json": "29dbe12657ad5d3c325e0a8e78f9ffa1b274b7eb746fa291af4a38583a5a5764",
+      "seed4/50.json": "f8e8b86992340f64620694dd284e90db78a9f61ce773255d93c6545e837e3d2e"
+    },
+    "raw_files": [
+      "DD_A.txt",
+      "DD_graph_indicator.txt",
+      "DD_graph_labels.txt",
+      "DD_node_labels.txt"
+    ]
+  },
+  "ENZYMES": {
+    "task": "graph",
+    "processed": "data/TUDataset/ENZYMES/processed/data.pt",
+    "input_sha256": "89addb3dfeb832fd82d2486328b5fe52a9994f375d384ce3404fd7199da79ded",
+    "splits": {
+      "seed0/5.json": "b5cbb93d466be949691dc9eb2f8831f3363e4576e20f925454b38df78b6c20d3",
+      "seed0/10.json": "81ad872102fdce43fe360548fea2a38d287ad6037562e6dfa6f14757138851da",
+      "seed0/20.json": "67cc0d06db00f2aee69b1478dbbcb3785f8b24b1b61bab28e30baaf37fab4fe7",
+      "seed0/50.json": "adc7d2654229c2a66e2c0ded9112e651f08a7c98461105d1b4522d35887b1219",
+      "seed1/5.json": "bea1fc4bd4ee2ffee05d7f6374559da47041dcea7ec3546bd5e899c26dce9893",
+      "seed1/10.json": "90672ac9aa6946a5f018a5b1ecea9cc38cf781506193ee0271e5a60e3f841dec",
+      "seed1/20.json": "81533b8b6680f20dec9b55fa98c54a6806720c8eb3c1f8f271b91bd44cd3499e",
+      "seed1/50.json": "9447a393f671ab8484c3b3e07a834cfca2fd01543801b34b346af5ecea7a09c2",
+      "seed2/5.json": "4f709543f096da2e2aa2382afb2ffe9217dde16743f52399a9be798f7ddcd295",
+      "seed2/10.json": "39153c3186e66ab1f6722c7fde3051c58982a60d7795ac4bf719e52fe356430d",
+      "seed2/20.json": "cd8b54a87b7017cbd96944dcdd493f6c64c3dd9abd116c9e93ed274a19a81dfc",
+      "seed2/50.json": "b3608ee332a133cdcc9c98e2ab7346f8de22ed76c329669a48226461df8a4670",
+      "seed3/5.json": "0ad4ed1cbab93bedd74f34e6719396d76f0c22754b85785bc9274df83b034c11",
+      "seed3/10.json": "a8e0f7a419cc10aeef60521fe3576f06250c54457219fbcc84a96ffc1774c558",
+      "seed3/20.json": "d1c41dc2ecc61fe07e8c2c40b2d3f0ee88f8dc90a1eef2e319033e2a4f35aedc",
+      "seed3/50.json": "b0e999b306444a2fdb0d2b62ba23822c85028a18ce829c6543b957d442413149",
+      "seed4/5.json": "14356d765ec614ed13905e77ecbaa11e973fecd4b3a7efeb0b99257437ded941",
+      "seed4/10.json": "8be44288ac833a5ced420b55cd3bce0293facbbaceb2d24c78a119330eca73c8",
+      "seed4/20.json": "80d26ef3a66e81297b21e3291b146f0c0b40fa748d09d84ad5566cbabac51d44",
+      "seed4/50.json": "16696027e7c87374b70184a3990f52be89255defd3c0c6399977adf76691ed7c"
+    },
+    "raw_files": [
+      "ENZYMES_A.txt",
+      "ENZYMES_graph_indicator.txt",
+      "ENZYMES_graph_labels.txt",
+      "ENZYMES_node_attributes.txt",
+      "ENZYMES_node_labels.txt"
+    ]
+  },
+  "Flickr": {
+    "task": "node",
+    "processed": "data/Flickr/processed/data.pt",
+    "input_sha256": "30dd690ab7035e3a2b361bfb85296c37c3ba1853c6070f0b9c94a7a3aca8102c",
+    "splits": {
+      "seed0/5.json": "cbad5b1abf7866552695e22d507b4098409b6c3ccbba9ba39a028402737708dd",
+      "seed1/5.json": "52a04c582f4bd31816ed0d3f91215792bc0e427d2d16bf2dda996021ba3782bc",
+      "seed2/5.json": "911b04fa9716bb1e1749574b7ed7f475bb836fb46a0128daba45f54aff6b5ece",
+      "seed3/5.json": "52463fbb74cb8369cf463d8a7725957ed4be91b70a10a746c8ffe11a0d5c6285",
+      "seed4/5.json": "e3e036263943cd70961d4699ddb1f4db2f882ba824c9108da005582f8235e577"
+    }
+  },
+  "Mutagenicity": {
+    "task": "graph",
+    "processed": "data/TUDataset/Mutagenicity/processed/data.pt",
+    "input_sha256": "3960421e0a8896fe2d33c92ef0ed1fe7ebab561451a22824473151d35519f5fc",
+    "splits": {
+      "seed0/50.json": "44759dffdb67f0e1e3e0c4edc1d747a1dfc137cdd6d8609bf35c129b7e6ef244",
+      "seed1/50.json": "3bb26ce0d1cef468916fe4fc8ffa9e77c65a75d1afa9d0e14bbf818065034d6c",
+      "seed2/50.json": "999e6c7339ec4cda821aabceaf952c7eaaa0fb33287deae1a1131b8ba30dd290",
+      "seed3/50.json": "2227f55ed6a17b5cf681fe9ece9da33f4161c584070db78385b149198fd65307",
+      "seed4/50.json": "318076fad699b905d893f4ee2b9988438010d377255483baca423cee6cf7d2c6"
+    },
+    "raw_files": [
+      "Mutagenicity_A.txt",
+      "Mutagenicity_edge_labels.txt",
+      "Mutagenicity_graph_indicator.txt",
+      "Mutagenicity_graph_labels.txt",
+      "Mutagenicity_node_labels.txt"
+    ]
+  },
+  "NCI1": {
+    "task": "graph",
+    "processed": "data/TUDataset/NCI1/processed/data.pt",
+    "input_sha256": "835c40cfedcd83f59327cf219a0bd464bbe3b8896202d6c276f9ad52349329aa",
+    "splits": {
+      "seed0/50.json": "c74c29758214a1793283b94324e751291a6d05baef1129956a926bc284454c59",
+      "seed1/50.json": "efe6227dbddf130de2157f62859b526b40fe65a3759ce8e4bb855d83639b23e5",
+      "seed2/50.json": "496401f9695a8614eed718a36f4714878289f43e1b78e4f72fedffb53bceb65e",
+      "seed3/50.json": "c1fd82ea6bd91384ca6202d43b9279c7cdd7801e365a83754d5efb8329cc6d3e",
+      "seed4/50.json": "0982199420820f4826bd1300455d20c6bf14dc9bccf5ece634ad9658b2b71f12"
+    },
+    "raw_files": [
+      "NCI1_A.txt",
+      "NCI1_graph_indicator.txt",
+      "NCI1_graph_labels.txt",
+      "NCI1_node_labels.txt"
+    ]
+  },
+  "NCI109": {
+    "task": "graph",
+    "processed": "data/TUDataset/NCI109/processed/data.pt",
+    "input_sha256": "d030738942de6b738fed875dd71b400717f4036a9c6ab72d92c99a23fd492ced",
+    "splits": {
+      "seed0/50.json": "97bb86d9dad6e5bb7c4cba0c6af3b4e57e828a2e7394706a8224c73f64e9361f",
+      "seed1/50.json": "adcf712217cb1ff3eb163ae9bf57c8a485a0b057892ab304d20096fd67e89d37",
+      "seed2/50.json": "b8b1a1b687d1bb8216b812cc343bb9cb1d3891da4ea346df82fa705a03256f13",
+      "seed3/50.json": "0abf5036c730cd08f855a297ae860234af29b7b700df4935790e4c4d7ceb5697",
+      "seed4/50.json": "22a9ef6d2f8e98023bf18d9d6cbf7e645a9acc5e8fda599c88819eeac67bbcc8"
+    },
+    "raw_files": [
+      "NCI109_A.txt",
+      "NCI109_graph_indicator.txt",
+      "NCI109_graph_labels.txt",
+      "NCI109_node_labels.txt"
+    ]
+  },
+  "PubMed": {
+    "task": "node",
+    "processed": "data/Planetoid/PubMed/processed/data.pt",
+    "input_sha256": "b1f6089ecac9ce411934dfdd10576dfe8c09e65e0fce49f9163eec37e0776332",
+    "splits": {
+      "seed0/5.json": "ba734b8e62a7d404ba7223abd26d43ea64b568d4d4230f55175cb3deaf255fdf",
+      "seed1/5.json": "3013924d37da0aadc4f8e1fcf26d9a209ef36b5f299ebf6ed8d657f2479b5193",
+      "seed2/5.json": "bdd8c44c132dbc426015facd6f8de7ec3a5523ebe55a6ba5db04994d3daf044c",
+      "seed3/5.json": "b98d3b7a371cda68302b0aa66b7b2f3600a2b97ece0d3abff52820ee576859c3",
+      "seed4/5.json": "4e660539d6086a8afb9e771f3808514b19eaeeb012fe565c135816ab3220d62c"
+    },
+    "raw_sha256": {
+      "ind.pubmed.allx": "508e538e2abdccdd54c4d3e9f49d638b4af7107d85845f66ddea5a5152658b7e",
+      "ind.pubmed.ally": "0c37bbe3b5014ec365e9d393cf4791925e5ed94fb194305d74f064a8d7b50f0e",
+      "ind.pubmed.graph": "5b89f0036ca22909471f1e6558eb42fa06e0c730a577bde5b058b40638f81dc9",
+      "ind.pubmed.test.index": "b101d421688bbaecbd82e8a18f1e282378d6830f3a37666f28ebc47f844341b5",
+      "ind.pubmed.tx": "4eb5f5d0f30f26497eb0ac6ac9719d09c67e284f1ed0385c93f3ef27a671da3d",
+      "ind.pubmed.ty": "ee2e0d4819d9fbcc403689c3bf2e49face401b605932f093bc58ab6461130fdd",
+      "ind.pubmed.x": "fbe9cb5c47200d1b7769a26e579be3b7130b556831f9d850e77c4c74f2599b33",
+      "ind.pubmed.y": "e6c807633307a07ed659249006536a147c7999c797f11a2560752990181b41b3"
+    }
+  },
+  "ogbn-arxiv": {
+    "task": "node",
+    "processed": "data/ogb/ogbn_arxiv/processed/geometric_data_processed.pt",
+    "input_sha256": "0e27266ecd7945a586083638eab2cec4504d7e95e71a037cfe9a4f365075af80",
+    "splits": {
+      "seed0/5.json": "7489add9db352a621ad79967aec629286a95f7f3f1787be7ec929a56a7378fb9",
+      "seed1/5.json": "b8b30b224a9fc0a32d67697e2a308ee273fb0918a3b2f303a7ededafa9b940bc",
+      "seed2/5.json": "b922e4c1bedcb1f162f62b71172681dfa5c9939a3f93a7a195b6b322028a3219",
+      "seed3/5.json": "739cef2f4f6104d27c1751fb33d996c3a5ec772150a6c07f1a249a3fad227ce8",
+      "seed4/5.json": "c390fc728556b973de518db1a304999157c04bf4432a01abc92f9f8ddbd66291"
+    }
+  }
+}

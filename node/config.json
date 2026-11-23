@@ -1,0 +1,92 @@
+{
+  "defaults": {
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "dropout": 0.5,
+    "num_anchors": 10,
+    "carmm_config": {
+      "mod_scale": 0.5,
+      "history_scale": 0.5,
+      "history_init": 0.05
+    },
+    "batch_size": 32,
+    "backbone": "GCN",
+    "num_layers": 2,
+    "hidden_dim": 128,
+    "num_hops": 2,
+    "pooling": "mean",
+    "context": "per-target-node induced two-hop subgraph",
+    "optimizer": "Adam",
+    "mixed_precision": false,
+    "shots": 5,
+    "epochs": 200,
+    "seeds": [0, 1, 2, 3, 4],
+    "encoder_freezing": "optimizer_exclusion_requires_grad_unchanged",
+    "encoder_training_mode": true,
+    "batchnorm": "absent",
+    "eps": 0.000001,
+    "pcmm_strength_initialization": 0.0,
+    "camp": true,
+    "pcmm": true,
+    "torch_threads": 1,
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "context_summary": "mean_plus_learnable_center",
+    "alpha_location": "camp_context_each_depth",
+    "context_alpha_initial": 0.0,
+    "context_alpha_learnable": true
+  },
+  "datasets": {
+    "Cora": {
+      "lr": 0.003,
+      "carmm_config": {
+        "mod_scale": 1.0
+      }
+    },
+    "CiteSeer": {
+      "weight_decay": 0.0001,
+      "carmm_config": {
+        "mod_scale": 1.0,
+        "history_scale": 0.1
+      }
+    },
+    "PubMed": {
+      "lr": 0.0015,
+      "weight_decay": 0.0005,
+      "dropout": 0.65,
+      "torch_threads": 8,
+      "carmm_config": {
+        "mod_scale": 0.75,
+        "history_scale": 0.75,
+        "history_init": 0.25
+      }
+    },
+    "ogbn-arxiv": {
+      "lr": 0.003,
+      "dropout": 0.65,
+      "torch_threads": 4
+    },
+    "Flickr": {
+      "lr": 0.01,
+      "torch_threads": 8,
+      "carmm_config": {
+        "mod_scale": 0.75,
+        "history_scale": 0.75,
+        "history_init": 0.1
+      }
+    }
+  },
+  "overrides": {
+    "Cora/EdgePredGraphPrompt": {
+      "carmm_config": {
+        "history_scale": 1.0,
+        "history_init": 0.35
+      }
+    },
+    "PubMed/GraphCL": {
+      "num_anchors": 20
+    }
+  }
+}

@@ -1,0 +1,4 @@
+torch==2.4.1
+torch-geometric==2.5.1
+numpy>=1.23,<2
+ogb==1.3.6

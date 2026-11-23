@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "dropout": 0.5,
+    "num_anchors": 5,
+    "batch_size": 32,
+    "num_layers": 5,
+    "hidden_dim": 128,
+    "epochs": 200,
+    "carmm_config": {
+      "mod_scale": 0.5,
+      "history_scale": 0.5,
+      "history_init": 0.05,
+      "eps": 1e-6
+    }
+  },
+  "datasets": {
+    "ENZYMES": {},
+    "DD": {},
+    "NCI1": {},
+    "NCI109": {},
+    "Mutagenicity": {}
+  },
+  "overrides": {},
+  "metadata": {
+    "pretrains": ["GraphCL", "SimGRACE", "EdgePredGPPT", "EdgePredGraphPrompt"],
+    "note": "Defaults recovered from retained Graph source and launch scripts; supplement manifests confirm their scoped jobs. Exact historical launch equivalence is unverified. The preparation command installs ordered splits, and the --with-encoders option verifies the bundled GIN checkpoints and copies missing checkpoints to a custom data directory when one is specified."
+  }
+}

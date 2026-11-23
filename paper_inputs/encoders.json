@@ -1,0 +1,62 @@
+{
+  "CiteSeer": {
+    "CiteSeer_EdgePredGPPT_GCN_0.pth": "9ab13c25ce0838ecf79795808b278753203133af6f6d595c5688af4d9d96c888",
+    "CiteSeer_EdgePredGraphPrompt_GCN_0.pth": "3ee53f9edd3ed172d21fd6443aa51216fcb7c21e2020791687c12430cb24a5a7",
+    "CiteSeer_GraphCL_GCN_0.pth": "84561cad47caed334948c988d1b4345ff90692bcc906af2dcc12b114c090aede",
+    "CiteSeer_SimGRACE_GCN_0.pth": "bdcf4a019440daaa0ccace8d8de9be2047190d1ad2e761e3fbd7ba1aec28f2b3"
+  },
+  "Cora": {
+    "Cora_EdgePredGPPT_GCN_0.pth": "9e7187a0caa00d6b7dba927d5c30d332643f1a7459107c0bc40dbe4c0ce8cb0c",
+    "Cora_EdgePredGraphPrompt_GCN_0.pth": "e5056a7c5a77548751b7ce03d256f413060e9e7ba3ac6a2c4518d02ca1ed4b5a",
+    "Cora_GraphCL_GCN_0.pth": "91ba101b2fff952af852dfd09c9e3e1298fa8f6973c13f0512734631da255b94",
+    "Cora_SimGRACE_GCN_0.pth": "208efc575d1c36c14cc8dcc805cd11fc06cc4e46c3d849314b83f29705ec4223"
+  },
+  "DD": {
+    "DD_EdgePredGPPT_GIN_5.pth": "9c9f982f06d0ea1dd5639c57eeb89ae657db42ed3d18a8cf1f2fc0a60ef97d88",
+    "DD_EdgePredGraphPrompt_GIN_5.pth": "05d41505d2fa7cc650b76d8bd38083d110b40d092c3e05939c5931ddcf04836d",
+    "DD_GraphCL_GIN_5.pth": "cc45469a704e93b2af9b5ae3ce0c25e648a52d8cbdf5adbb8263c4a058466730",
+    "DD_SimGRACE_GIN_5.pth": "82e426d08e54f1e21ca453977fbb138721306654131431c418201d27272e648a"
+  },
+  "ENZYMES": {
+    "ENZYMES_EdgePredGPPT_GIN_5.pth": "262b23faf418243e69591660eb18883ffaa0d8b36fdb43ae2b91189c1a21f31a",
+    "ENZYMES_EdgePredGraphPrompt_GIN_5.pth": "daa94b9e3facdff2a99280f55593f716a6b030bbb106b3c0417c6c6697fc7679",
+    "ENZYMES_GraphCL_GIN_5.pth": "8af4d69c8e32f242f4cbd0d819848d3505afc81f20ac951d5069902332793218",
+    "ENZYMES_SimGRACE_GIN_5.pth": "6c5086c25fa6211e3978d9796977b0cd9de003b01010ede9a28c637a3215ba0f"
+  },
+  "Flickr": {
+    "Flickr_EdgePredGPPT_GCN_0.pth": "46c4ccf25fa7a1a94afcf9b3ca822dd4f0ef709347927d4f0d8f8563b071f361",
+    "Flickr_EdgePredGraphPrompt_GCN_0.pth": "b5c6732ff5b635a24f848468d1e61d8180d4a2caa6b3a3c7a4adcb38ace426b0",
+    "Flickr_GraphCL_GCN_0.pth": "c38c31340b3931c37a8403f60eea634945d5870955f7ab3dad6da89e95ebf4bd",
+    "Flickr_SimGRACE_GCN_0.pth": "1b7788f4644127235667167fb5ea06874869485fd99141ae9ebe5f8e470040ca"
+  },
+  "Mutagenicity": {
+    "Mutagenicity_EdgePredGPPT_GIN_5.pth": "b2cfdcd901429631d7e1bb3699e483c21e81688e816a80f05cf7b2f455916e10",
+    "Mutagenicity_EdgePredGraphPrompt_GIN_5.pth": "6eaf651471ffe9d45e20ef117f533963eecf6c4d6d25ba3663e246be19ffa77d",
+    "Mutagenicity_GraphCL_GIN_5.pth": "8b268b2d35944558f0cb547066f50f20b01bb0b5de412828c6dc9c16e24cd513",
+    "Mutagenicity_SimGRACE_GIN_5.pth": "b41bd95653bca2119dbb4d4893c2a18d8b823b5a3533ccb129d1ccf5e4afb5f8"
+  },
+  "NCI1": {
+    "NCI1_EdgePredGPPT_GIN_5.pth": "b380076305c4ba66c787d7197baefa6f4e9ff8b8ab8761fac6a3e41c7f1ef837",
+    "NCI1_EdgePredGraphPrompt_GIN_5.pth": "f6a38ca754013b813871897e4b52c5a578b3d2823fcb94babc7d0044b9562ffa",
+    "NCI1_GraphCL_GIN_5.pth": "1d715940c3563b9c9fd605bd0ec662b0eabcf196204ed3121ae81d07722f4280",
+    "NCI1_SimGRACE_GIN_5.pth": "066bb199d9ae73518d8c708d00059bc157b23d8ead130ecd7c2916e77449c91f"
+  },
+  "NCI109": {
+    "NCI109_EdgePredGPPT_GIN_5.pth": "9b9071a83475ca4ec0ff6e1a6f8d602107c2c290120221f80fa3a946c6f87b0e",
+    "NCI109_EdgePredGraphPrompt_GIN_5.pth": "4291ce51064d97f3850640cb7d67590cc24b723d5a31d9a69ccc25d2e6e88197",
+    "NCI109_GraphCL_GIN_5.pth": "3701064a26a7ffe75a59d1a594706d29689fbe442a32fb461a18471b3c87dfcc",
+    "NCI109_SimGRACE_GIN_5.pth": "9c9bf9edcb12c06d85beeedbf0103605a186bedc2fbeafa0ae461bec3493c69b"
+  },
+  "PubMed": {
+    "PubMed_EdgePredGPPT_GCN_0.pth": "ec3c903e4001db300502c09b8957c322d893abc2e77dedef1440fb882e0037ce",
+    "PubMed_EdgePredGraphPrompt_GCN_0.pth": "0665901a938409e0887542c1288a317cf61a6fe2cca27932da30ebb3add42ecb",
+    "PubMed_GraphCL_GCN_0.pth": "0412b13621ea1d2d80d0679723efac13612642db383a0ea649b0348925a4d8fd",
+    "PubMed_SimGRACE_GCN_0.pth": "8652e4a8543be9b8f10cbe99188adc44f6d2ffb61c142c74c1b446f3ac679516"
+  },
+  "ogbn-arxiv": {
+    "ogbn-arxiv_EdgePredGPPT_GCN_0.pth": "f0df11f1b844281675b895250702e9eed641b082a7dd4a243f7649e341cb1b40",
+    "ogbn-arxiv_EdgePredGraphPrompt_GCN_0.pth": "52eb5090951b6a619087e1c696edf4231d650eaaa87f9f0e0964f3ac7a5bc589",
+    "ogbn-arxiv_GraphCL_GCN_0.pth": "655518b747684b98767f3320aef6b54bf991134163efb8c1d2058fc76edf8900",
+    "ogbn-arxiv_SimGRACE_GCN_0.pth": "4bc948731fddc228e7a2d77f8eab573f2f0fa32c14e0583d8f780a103bff0b5a"
+  }
+}
