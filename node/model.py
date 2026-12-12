@@ -184,8 +184,6 @@ def build(input_dim, classes, config, variant='full', pretrained=None, device='c
         'full': dict(camp=True, pcmm=True),
         'camp_only': dict(camp=True, pcmm=False),
         'pcmm_only': dict(camp=False, pcmm=True),
-        'both_off': dict(camp=False, pcmm=False),
-        'neither': dict(camp=False, pcmm=False),
     }
     if variant not in modules:
         raise ValueError('Unknown Node variant: ' + str(variant))

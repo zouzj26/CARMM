@@ -82,7 +82,7 @@ The examples use CUDA by default. For CPU training, append `--device cpu` to the
 | Paper section | Entry point under `node/` or `graph/` | Options |
 | --- | --- | --- |
 | 5.2 Overall Performance | `main/run.py` | Use `--dataset` and `--pretrain` as in the examples above. |
-| 5.3 Ablation Study | `ablation/run.py` | `--variant` takes `full` (CARMM), `pcmm_only` (w/o CAMP), `camp_only` (w/o PCMM), or `neither`. |
+| 5.3 Ablation Study | `ablation/run.py` | `--variant` takes `full` (CARMM), `pcmm_only` (w/o CAMP), or `camp_only` (w/o PCMM). |
 | 5.4 Effect of Label Budget | `label budget/run.py` | Use `--shots` with 1, 5, 10, or 20 for nodes and 5, 10, 20, or 50 for graphs. |
 | 5.5 Performance under Controlled Corruptions | `corruption/run.py` | Pass the checkpoint trained on clean data with `--checkpoint`. |
 

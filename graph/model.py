@@ -130,7 +130,7 @@ class PCMMOnlyPrompt(EndpointRoutedPrompt):
 class GraphModel(nn.Module):
     def __init__(self, input_dim, classes, config, variant="full", pretrained=None, device="cpu"):
         super().__init__()
-        if variant not in ("full", "camp_only", "pcmm_only", "neither"):
+        if variant not in ("full", "camp_only", "pcmm_only"):
             raise ValueError("Unsupported graph variant: " + str(variant))
         self.variant = variant
         self.encoder = GIN(
@@ -157,9 +157,6 @@ class GraphModel(nn.Module):
         elif variant == "pcmm_only":
             self.prompt = PCMMOnlyPrompt(dims, config["num_anchors"], eps=carmm.get("eps", 1e-6))
             self.prompt_type = "PCMMOnlyPrompt"
-        else:
-            self.prompt = EndpointRoutedPrompt(dims, config["num_anchors"])
-            self.prompt_type = "EndpointRoutedPrompt"
         self.prompt.to(device)
 
     def forward(self, batch):

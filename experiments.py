@@ -25,7 +25,7 @@ def parser(task, experiment):
     else:
         p.set_defaults(shots=50 if task == "graph" else 5)
     if experiment == "ablation":
-        p.add_argument("--variant", choices=["neither", "camp_only", "pcmm_only", "full"], required=True)
+        p.add_argument("--variant", choices=["camp_only", "pcmm_only", "full"], required=True)
     else:
         p.set_defaults(variant="full")
     if experiment == "corruption":
