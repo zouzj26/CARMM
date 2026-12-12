@@ -5,12 +5,27 @@
 Zhijie Zou, Xin He, and Xin Wang · Jilin University  
 Zhijie Zou and Xin He contributed equally.
 
-CARMM is a cross-granularity graph prompt-tuning framework for few-shot node and graph classification. It uses the context of each input to guide how individual features are transmitted along its edges while keeping the pre-trained encoder fixed.
+CARMM is a cross-granularity graph prompt-tuning framework for **few-shot node and graph classification**. This repository contains the CARMM implementation, fixed data splits, and 40 pretrained encoder checkpoints.
 
-- **Compatibility-Aware Multi-Scale Prompting (CAMP)** weights summaries from different propagation depths according to their compatibility and uses them to adapt a shared prompt bank to the input. For each directed message, the source and target representations determine how the adapted anchors are combined into a prompt.
-- **Prompt-Conditioned Message Modulation (PCMM)** uses the composed prompt to scale each source-node feature by a bounded factor and injects the same prompt additively into the message.
+## Overview
 
-In the main experiments, CARMM achieves the highest mean accuracy in 36 of the 40 combinations of dataset and pre-training strategy.
+CARMM links input-level context, prompt composition for each directed message, and feature-wise message transmission. For node classification, the input is a target-centered local subgraph. For graph classification, it is the complete input graph.
+
+- **Compatibility-Aware Multi-Scale Prompting (CAMP)** combines summaries from the current and earlier propagation depths according to their cross-depth compatibility. The resulting input condition adapts a shared anchor prompt bank. Endpoint-conditioned routing then composes the adapted anchors into a prompt for each directed message.
+- **Prompt-Conditioned Message Modulation (PCMM)** uses each composed prompt to generate bounded gains for individual features of the source-node representation. The same prompt is added to the message as task-relevant content.
+
+During downstream adaptation, we optimize only the prompt modules and the linear classifier. The pre-trained encoder weights remain fixed.
+
+## Main results
+
+The main experiments evaluate CARMM on five node-classification and five graph-classification datasets under four pre-training strategies: GraphCL, SimGRACE, EP-GPPT, and EP-GraphPrompt. CARMM achieves the **highest mean accuracy in 36 of the 40 dataset–pre-training configurations**.
+
+| Task | Labeled examples per class | Configurations with the highest mean accuracy |
+| --- | --- | --- |
+| Node classification | 5 nodes | 17 / 20 |
+| Graph classification | 50 graphs | 19 / 20 |
+
+Results are reported as the mean and standard deviation over five random seeds. Ablation studies examine the contributions of CAMP and PCMM. Additional experiments evaluate performance across label budgets and under controlled feature and structural corruptions.
 
 ## Installation
 
