@@ -9,4 +9,12 @@ CARMM is a graph prompt-tuning framework for few-shot node and graph classificat
 
 Compatibility-Aware Multi-Scale Prompting (CAMP) uses summaries from multiple propagation depths to adapt a shared prompt bank to each input. The source and target representations determine how the adapted anchors are combined into a prompt for each directed message. Prompt-Conditioned Message Modulation (PCMM) uses that prompt both to scale individual source-node features by bounded factors and to inject task-relevant information into the message.
 
+## Author contributions
+
+Zhijie Zou and Xin He conceived the study, developed the methodology, and wrote the original draft. Zhijie Zou implemented CARMM, conducted the experiments, performed the formal analysis, and prepared the figures. Xin He reviewed and edited the manuscript. Xin He and Xin Wang supervised the work.
+
+## Competing interests
+
+The authors declare that they have no competing interests.
+
 [Paper citation](CITATION.cff) · [Corresponding author, Xin Wang](mailto:xinwang@jlu.edu.cn)

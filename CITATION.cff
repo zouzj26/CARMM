@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the CARMM paper when using this software."
 title: CARMM
 type: software
+url: "https://github.com/zouzj26/CARMM"
 authors:
   - family-names: Zou
     given-names: Zhijie
@@ -12,6 +13,9 @@ contact:
 preferred-citation:
   type: unpublished
   title: "CARMM: Cross-Granularity Adaptation via Prompt-Resource and Message Modulation for Few-Shot Graph Learning"
+  year: 2026
+  notes: "Manuscript"
+  url: "https://github.com/zouzj26/CARMM"
   authors:
     - family-names: Zou
       given-names: Zhijie
