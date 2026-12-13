@@ -144,7 +144,8 @@ class GraphModel(nn.Module):
             )
             self.encoder.load_state_dict(state, strict=True)
         self.encoder.to(device)
-        # Keep the historical encoder -> classifier -> prompt initialization order.
+        # Preserve encoder -> classifier -> prompt initialization order:
+        # constructing these modules consumes the seeded random stream.
         self.classifier = nn.Linear(config["hidden_dim"], classes).to(device)
         dims = [input_dim] + [config["hidden_dim"]] * (config["num_layers"] - 1)
         carmm = dict(config["carmm_config"])

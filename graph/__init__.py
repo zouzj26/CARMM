@@ -1,4 +1,4 @@
-"""Graph classification adapters and source-recovered configuration."""
+"""Graph classification adapters and configuration loading for CARMM."""
 
 import copy
 import json

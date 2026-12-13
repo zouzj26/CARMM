@@ -25,6 +25,6 @@
   "overrides": {},
   "metadata": {
     "pretrains": ["GraphCL", "SimGRACE", "EdgePredGPPT", "EdgePredGraphPrompt"],
-    "note": "Defaults recovered from retained Graph source and launch scripts; supplement manifests confirm their scoped jobs. Exact historical launch equivalence is unverified. The preparation command installs ordered splits, and the --with-encoders option verifies the bundled GIN checkpoints and copies missing checkpoints to a custom data directory when one is specified."
+    "note": "Graph classification uses a five-layer GIN with hidden dimension 128, mean readout, and a linear classifier. The current file uses common defaults for all five graph datasets and four pre-training strategies. Settings are resolved as defaults, then dataset settings, then dataset/pre-training overrides. The downstream protocol uses 50 labeled graphs per class, seeds 0-4, and 200 epochs of Adam optimization with batch size 32; only prompt and classifier parameters enter the optimizer. The preparation command installs ordered splits from paper_inputs/splits.zip. The --with-encoders option verifies the bundled GIN checkpoints against paper_inputs/encoders.json and copies missing checkpoints to a custom data directory when one is specified."
   }
 }
