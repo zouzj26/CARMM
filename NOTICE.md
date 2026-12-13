@@ -11,7 +11,7 @@ Compatibility-Aware Multi-Scale Prompting (CAMP) uses summaries from multiple pr
 
 ## Licensing scope
 
-The MIT License in LICENSE applies to original code and documentation contributed by the CARMM authors. It does not relicense datasets or pretrained encoder checkpoints, including the files in `node-inputs/pretrained_gnns/` and `graph-inputs/pretrained_gnns/`. Rights in those materials remain with their respective rights holders, and their applicable terms and permissions must be checked separately.
+The MIT License in LICENSE applies to original code and documentation contributed by the CARMM authors. It does not relicense datasets. Rights in those materials remain with their respective rights holders, and their applicable terms and permissions must be checked separately.
 
 ## Author contributions
 

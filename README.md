@@ -69,7 +69,7 @@ Run an entry point with `--help` for its options, for example `python "node/labe
 
 ## License
 
-Original CARMM contributions are available under the [MIT License](LICENSE). See [licensing scope](NOTICE.md#licensing-scope) for datasets and pretrained checkpoints.
+Original CARMM contributions are available under the [MIT License](LICENSE). See [licensing scope](NOTICE.md#licensing-scope) for datasets.
 
 ## Citation
 
