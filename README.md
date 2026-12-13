@@ -67,6 +67,10 @@ The following entry points are available under both `node/` and `graph/`.
 
 Run an entry point with `--help` for its options, for example `python "node/label budget/run.py" --help`.
 
+## License
+
+Original CARMM contributions are available under the [MIT License](LICENSE). See [licensing scope](NOTICE.md#licensing-scope) for third-party code, data, and pretrained checkpoints.
+
 ## Citation
 
 If you use CARMM in your research, please cite the manuscript.
